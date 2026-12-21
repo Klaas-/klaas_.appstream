@@ -2,6 +2,10 @@
 
 All notable changes to this collection are documented in this file.
 
+## 0.7.0 (2026-12-21)
+
+- chore: update appstream vars data
+
 ## 0.6.0 (2026-11-16)
 
 - chore: update appstream vars data
