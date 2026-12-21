@@ -472,7 +472,502 @@ appstream_check_grouped:
       end_date: '2022-11-03'
       impl: package
       os_major: 8
+    - name: gcc-toolset-10-annobin
+      stream: '10'
+      end_date: '2022-11-03'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-10-binutils
+      stream: '10'
+      end_date: '2022-11-03'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-10-binutils-devel
+      stream: '10'
+      end_date: '2022-11-03'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-10-build
+      stream: '10'
+      end_date: '2022-11-03'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-10-dwz
+      stream: '10'
+      end_date: '2022-11-03'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-10-dyninst
+      stream: '10'
+      end_date: '2022-11-03'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-10-dyninst-devel
+      stream: '10'
+      end_date: '2022-11-03'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-10-elfutils
+      stream: '10'
+      end_date: '2022-11-03'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-10-elfutils-debuginfod-client
+      stream: '10'
+      end_date: '2022-11-03'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-10-elfutils-debuginfod-client-devel
+      stream: '10'
+      end_date: '2022-11-03'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-10-elfutils-devel
+      stream: '10'
+      end_date: '2022-11-03'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-10-elfutils-libelf
+      stream: '10'
+      end_date: '2022-11-03'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-10-elfutils-libelf-devel
+      stream: '10'
+      end_date: '2022-11-03'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-10-elfutils-libs
+      stream: '10'
+      end_date: '2022-11-03'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-10-gcc
+      stream: '10'
+      end_date: '2022-11-03'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-10-gcc-c++
+      stream: '10'
+      end_date: '2022-11-03'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-10-gcc-gdb-plugin
+      stream: '10'
+      end_date: '2022-11-03'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-10-gcc-gfortran
+      stream: '10'
+      end_date: '2022-11-03'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-10-gcc-plugin-devel
+      stream: '10'
+      end_date: '2022-11-03'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-10-gdb
+      stream: '10'
+      end_date: '2022-11-03'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-10-gdb-doc
+      stream: '10'
+      end_date: '2022-11-03'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-10-gdb-gdbserver
+      stream: '10'
+      end_date: '2022-11-03'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-10-libasan-devel
+      stream: '10'
+      end_date: '2022-11-03'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-10-libatomic-devel
+      stream: '10'
+      end_date: '2022-11-03'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-10-libitm-devel
+      stream: '10'
+      end_date: '2022-11-03'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-10-liblsan-devel
+      stream: '10'
+      end_date: '2022-11-03'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-10-libquadmath-devel
+      stream: '10'
+      end_date: '2022-11-03'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-10-libstdc++-devel
+      stream: '10'
+      end_date: '2022-11-03'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-10-libstdc++-docs
+      stream: '10'
+      end_date: '2022-11-03'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-10-libtsan-devel
+      stream: '10'
+      end_date: '2022-11-03'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-10-libubsan-devel
+      stream: '10'
+      end_date: '2022-11-03'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-10-ltrace
+      stream: '10'
+      end_date: '2022-11-03'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-10-make
+      stream: '10'
+      end_date: '2022-11-03'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-10-make-devel
+      stream: '10'
+      end_date: '2022-11-03'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-10-perftools
+      stream: '10'
+      end_date: '2022-11-03'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-10-runtime
+      stream: '10'
+      end_date: '2022-11-03'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-10-strace
+      stream: '10'
+      end_date: '2022-11-03'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-10-systemtap
+      stream: '10'
+      end_date: '2022-11-03'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-10-systemtap-client
+      stream: '10'
+      end_date: '2022-11-03'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-10-systemtap-devel
+      stream: '10'
+      end_date: '2022-11-03'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-10-systemtap-initscript
+      stream: '10'
+      end_date: '2022-11-03'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-10-systemtap-runtime
+      stream: '10'
+      end_date: '2022-11-03'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-10-systemtap-sdt-devel
+      stream: '10'
+      end_date: '2022-11-03'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-10-systemtap-server
+      stream: '10'
+      end_date: '2022-11-03'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-10-toolchain
+      stream: '10'
+      end_date: '2022-11-03'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-10-valgrind
+      stream: '10'
+      end_date: '2022-11-03'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-10-valgrind-devel
+      stream: '10'
+      end_date: '2022-11-03'
+      impl: package
+      os_major: 8
     - name: gcc-toolset-11
+      stream: '11'
+      end_date: '2023-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-11-annobin-annocheck
+      stream: '11'
+      end_date: '2023-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-11-annobin-docs
+      stream: '11'
+      end_date: '2023-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-11-annobin-plugin-gcc
+      stream: '11'
+      end_date: '2023-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-11-binutils
+      stream: '11'
+      end_date: '2023-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-11-binutils-devel
+      stream: '11'
+      end_date: '2023-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-11-build
+      stream: '11'
+      end_date: '2023-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-11-dwz
+      stream: '11'
+      end_date: '2023-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-11-dyninst
+      stream: '11'
+      end_date: '2023-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-11-dyninst-devel
+      stream: '11'
+      end_date: '2023-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-11-elfutils
+      stream: '11'
+      end_date: '2023-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-11-elfutils-debuginfod-client
+      stream: '11'
+      end_date: '2023-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-11-elfutils-debuginfod-client-devel
+      stream: '11'
+      end_date: '2023-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-11-elfutils-devel
+      stream: '11'
+      end_date: '2023-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-11-elfutils-libelf
+      stream: '11'
+      end_date: '2023-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-11-elfutils-libelf-devel
+      stream: '11'
+      end_date: '2023-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-11-elfutils-libs
+      stream: '11'
+      end_date: '2023-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-11-gcc
+      stream: '11'
+      end_date: '2023-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-11-gcc-c++
+      stream: '11'
+      end_date: '2023-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-11-gcc-gdb-plugin
+      stream: '11'
+      end_date: '2023-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-11-gcc-gfortran
+      stream: '11'
+      end_date: '2023-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-11-gcc-plugin-devel
+      stream: '11'
+      end_date: '2023-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-11-gdb
+      stream: '11'
+      end_date: '2023-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-11-gdb-doc
+      stream: '11'
+      end_date: '2023-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-11-gdb-gdbserver
+      stream: '11'
+      end_date: '2023-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-11-libasan-devel
+      stream: '11'
+      end_date: '2023-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-11-libatomic-devel
+      stream: '11'
+      end_date: '2023-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-11-libgccjit
+      stream: '11'
+      end_date: '2023-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-11-libgccjit-devel
+      stream: '11'
+      end_date: '2023-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-11-libgccjit-docs
+      stream: '11'
+      end_date: '2023-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-11-libitm-devel
+      stream: '11'
+      end_date: '2023-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-11-liblsan-devel
+      stream: '11'
+      end_date: '2023-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-11-libquadmath-devel
+      stream: '11'
+      end_date: '2023-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-11-libstdc++-devel
+      stream: '11'
+      end_date: '2023-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-11-libstdc++-docs
+      stream: '11'
+      end_date: '2023-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-11-libtsan-devel
+      stream: '11'
+      end_date: '2023-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-11-libubsan-devel
+      stream: '11'
+      end_date: '2023-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-11-ltrace
+      stream: '11'
+      end_date: '2023-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-11-make
+      stream: '11'
+      end_date: '2023-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-11-make-devel
+      stream: '11'
+      end_date: '2023-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-11-perftools
+      stream: '11'
+      end_date: '2023-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-11-runtime
+      stream: '11'
+      end_date: '2023-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-11-strace
+      stream: '11'
+      end_date: '2023-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-11-systemtap
+      stream: '11'
+      end_date: '2023-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-11-systemtap-client
+      stream: '11'
+      end_date: '2023-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-11-systemtap-devel
+      stream: '11'
+      end_date: '2023-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-11-systemtap-initscript
+      stream: '11'
+      end_date: '2023-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-11-systemtap-runtime
+      stream: '11'
+      end_date: '2023-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-11-systemtap-sdt-devel
+      stream: '11'
+      end_date: '2023-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-11-systemtap-server
+      stream: '11'
+      end_date: '2023-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-11-toolchain
+      stream: '11'
+      end_date: '2023-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-11-valgrind
+      stream: '11'
+      end_date: '2023-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-11-valgrind-devel
       stream: '11'
       end_date: '2023-11-09'
       impl: package
@@ -482,7 +977,177 @@ appstream_check_grouped:
       end_date: '2024-11-09'
       impl: package
       os_major: 8
+    - name: gcc-toolset-12-annobin-annocheck
+      stream: '12'
+      end_date: '2024-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-12-annobin-docs
+      stream: '12'
+      end_date: '2024-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-12-annobin-plugin-gcc
+      stream: '12'
+      end_date: '2024-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-12-binutils
+      stream: '12'
+      end_date: '2024-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-12-binutils-devel
+      stream: '12'
+      end_date: '2024-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-12-binutils-gold
+      stream: '12'
+      end_date: '2024-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-12-build
+      stream: '12'
+      end_date: '2024-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-12-dwz
+      stream: '12'
+      end_date: '2024-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-12-gcc
+      stream: '12'
+      end_date: '2024-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-12-gcc-c++
+      stream: '12'
+      end_date: '2024-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-12-gcc-gfortran
+      stream: '12'
+      end_date: '2024-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-12-gcc-plugin-annobin
+      stream: '12'
+      end_date: '2024-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-12-gcc-plugin-devel
+      stream: '12'
+      end_date: '2024-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-12-gdb
+      stream: '12'
+      end_date: '2024-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-12-libasan-devel
+      stream: '12'
+      end_date: '2024-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-12-libatomic-devel
+      stream: '12'
+      end_date: '2024-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-12-libgccjit
+      stream: '12'
+      end_date: '2024-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-12-libgccjit-devel
+      stream: '12'
+      end_date: '2024-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-12-libgccjit-docs
+      stream: '12'
+      end_date: '2024-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-12-libitm-devel
+      stream: '12'
+      end_date: '2024-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-12-liblsan-devel
+      stream: '12'
+      end_date: '2024-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-12-libquadmath-devel
+      stream: '12'
+      end_date: '2024-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-12-libstdc++-devel
+      stream: '12'
+      end_date: '2024-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-12-libstdc++-docs
+      stream: '12'
+      end_date: '2024-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-12-libtsan-devel
+      stream: '12'
+      end_date: '2024-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-12-libubsan-devel
+      stream: '12'
+      end_date: '2024-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-12-offload-nvptx
+      stream: '12'
+      end_date: '2024-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-12-runtime
+      stream: '12'
+      end_date: '2024-11-09'
+      impl: package
+      os_major: 8
     - name: gcc-toolset-13
+      stream: '13'
+      end_date: '2025-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-13-annobin-annocheck
+      stream: '13'
+      end_date: '2025-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-13-annobin-docs
+      stream: '13'
+      end_date: '2025-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-13-annobin-plugin-gcc
+      stream: '13'
+      end_date: '2025-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-13-binutils
+      stream: '13'
+      end_date: '2025-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-13-binutils-devel
+      stream: '13'
+      end_date: '2025-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-13-binutils-gold
       stream: '13'
       end_date: '2025-11-09'
       impl: package
@@ -497,7 +1162,92 @@ appstream_check_grouped:
       end_date: '2025-11-09'
       impl: package
       os_major: 8
+    - name: gcc-toolset-13-gcc-c++
+      stream: '13'
+      end_date: '2025-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-13-gcc-gfortran
+      stream: '13'
+      end_date: '2025-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-13-gcc-plugin-annobin
+      stream: '13'
+      end_date: '2025-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-13-gcc-plugin-devel
+      stream: '13'
+      end_date: '2025-11-09'
+      impl: package
+      os_major: 8
     - name: gcc-toolset-13-gdb
+      stream: '13'
+      end_date: '2025-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-13-libasan-devel
+      stream: '13'
+      end_date: '2025-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-13-libatomic-devel
+      stream: '13'
+      end_date: '2025-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-13-libgccjit
+      stream: '13'
+      end_date: '2025-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-13-libgccjit-devel
+      stream: '13'
+      end_date: '2025-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-13-libitm-devel
+      stream: '13'
+      end_date: '2025-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-13-liblsan-devel
+      stream: '13'
+      end_date: '2025-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-13-libquadmath-devel
+      stream: '13'
+      end_date: '2025-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-13-libstdc++-devel
+      stream: '13'
+      end_date: '2025-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-13-libstdc++-docs
+      stream: '13'
+      end_date: '2025-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-13-libtsan-devel
+      stream: '13'
+      end_date: '2025-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-13-libubsan-devel
+      stream: '13'
+      end_date: '2025-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-13-offload-nvptx
+      stream: '13'
+      end_date: '2025-11-09'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-13-runtime
       stream: '13'
       end_date: '2025-11-09'
       impl: package
@@ -687,6 +1437,246 @@ appstream_check_grouped:
       end_date: '2021-11-01'
       impl: package
       os_major: 8
+    - name: gcc-toolset-9-annobin
+      stream: '9.0'
+      end_date: '2021-11-01'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-9-binutils
+      stream: '9.0'
+      end_date: '2021-11-01'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-9-binutils-devel
+      stream: '9.0'
+      end_date: '2021-11-01'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-9-build
+      stream: '9.0'
+      end_date: '2021-11-01'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-9-dwz
+      stream: '9.0'
+      end_date: '2021-11-01'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-9-dyninst
+      stream: '9.0'
+      end_date: '2021-11-01'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-9-dyninst-devel
+      stream: '9.0'
+      end_date: '2021-11-01'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-9-dyninst-doc
+      stream: '9.0'
+      end_date: '2021-11-01'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-9-dyninst-static
+      stream: '9.0'
+      end_date: '2021-11-01'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-9-dyninst-testsuite
+      stream: '9.0'
+      end_date: '2021-11-01'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-9-elfutils
+      stream: '9.0'
+      end_date: '2021-11-01'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-9-elfutils-devel
+      stream: '9.0'
+      end_date: '2021-11-01'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-9-elfutils-libelf
+      stream: '9.0'
+      end_date: '2021-11-01'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-9-elfutils-libelf-devel
+      stream: '9.0'
+      end_date: '2021-11-01'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-9-elfutils-libs
+      stream: '9.0'
+      end_date: '2021-11-01'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-9-gcc
+      stream: '9.0'
+      end_date: '2021-11-01'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-9-gcc-c++
+      stream: '9.0'
+      end_date: '2021-11-01'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-9-gcc-gdb-plugin
+      stream: '9.0'
+      end_date: '2021-11-01'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-9-gcc-gfortran
+      stream: '9.0'
+      end_date: '2021-11-01'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-9-gcc-plugin-devel
+      stream: '9.0'
+      end_date: '2021-11-01'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-9-gdb
+      stream: '9.0'
+      end_date: '2021-11-01'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-9-gdb-doc
+      stream: '9.0'
+      end_date: '2021-11-01'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-9-gdb-gdbserver
+      stream: '9.0'
+      end_date: '2021-11-01'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-9-libasan-devel
+      stream: '9.0'
+      end_date: '2021-11-01'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-9-libatomic-devel
+      stream: '9.0'
+      end_date: '2021-11-01'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-9-libitm-devel
+      stream: '9.0'
+      end_date: '2021-11-01'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-9-liblsan-devel
+      stream: '9.0'
+      end_date: '2021-11-01'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-9-libquadmath-devel
+      stream: '9.0'
+      end_date: '2021-11-01'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-9-libstdc++-devel
+      stream: '9.0'
+      end_date: '2021-11-01'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-9-libstdc++-docs
+      stream: '9.0'
+      end_date: '2021-11-01'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-9-libtsan-devel
+      stream: '9.0'
+      end_date: '2021-11-01'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-9-libubsan-devel
+      stream: '9.0'
+      end_date: '2021-11-01'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-9-ltrace
+      stream: '9.0'
+      end_date: '2021-11-01'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-9-make
+      stream: '9.0'
+      end_date: '2021-11-01'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-9-make-devel
+      stream: '9.0'
+      end_date: '2021-11-01'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-9-perftools
+      stream: '9.0'
+      end_date: '2021-11-01'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-9-runtime
+      stream: '9.0'
+      end_date: '2021-11-01'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-9-strace
+      stream: '9.0'
+      end_date: '2021-11-01'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-9-systemtap
+      stream: '9.0'
+      end_date: '2021-11-01'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-9-systemtap-client
+      stream: '9.0'
+      end_date: '2021-11-01'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-9-systemtap-devel
+      stream: '9.0'
+      end_date: '2021-11-01'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-9-systemtap-initscript
+      stream: '9.0'
+      end_date: '2021-11-01'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-9-systemtap-runtime
+      stream: '9.0'
+      end_date: '2021-11-01'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-9-systemtap-sdt-devel
+      stream: '9.0'
+      end_date: '2021-11-01'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-9-systemtap-server
+      stream: '9.0'
+      end_date: '2021-11-01'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-9-toolchain
+      stream: '9.0'
+      end_date: '2021-11-01'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-9-valgrind
+      stream: '9.0'
+      end_date: '2021-11-01'
+      impl: package
+      os_major: 8
+    - name: gcc-toolset-9-valgrind-devel
+      stream: '9.0'
+      end_date: '2021-11-01'
+      impl: package
+      os_major: 8
     - name: git
       stream: 2.x
       end_date: '2029-05-31'
@@ -710,6 +1700,11 @@ appstream_check_grouped:
     - name: java-21-openjdk
       stream: '21'
       end_date: '2029-12-31'
+      impl: package
+      os_major: 8
+    - name: libasan6
+      stream: '11'
+      end_date: '2023-11-09'
       impl: package
       os_major: 8
     - name: make
